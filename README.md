@@ -18,7 +18,7 @@
 
 ```bash
 # Клонировать репозиторий
-git clone 
+git clone https://github.com/teshtvele/pr-review-service
 cd pr-review-service
 
 # Запустить сервис и базу данных
